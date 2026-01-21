@@ -33,5 +33,23 @@
     "save-file": "^2.3.1",
     "serialport": "^13.0.0",
     "socket.io": "^2.5.0"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "^6.12.0"
+  },
+  "bin": "app.js",
+  "pkg": {
+    "assets": [
+      "node_modules/open/xdg-open",
+      "node_modules/@serialport/bindings-cpp/prebuilds/**/*",
+      "node_modules/node-hid/prebuilds/**/*"
+    ],
+    "scripts": [
+      "platforms/**/*.js"
+    ],
+    "targets": [
+      "node22-linux-x64"
+    ],
+    "outputPath": "build/Release"
   }
 }

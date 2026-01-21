@@ -15,7 +15,7 @@ var _interopRequireDefault = require("@babel/runtime/helpers/interopRequireDefau
             var e = __dirname + "/version.json";
             fs.accessSync(e, fs.F_OK), r = require(e)
         } catch (e) {
-            var n = __dirname + "/../package.json";
+            var n = __dirname + "/package.json";
             fs.accessSync(n, fs.F_OK), r = require(n)
         }
         return r.version
