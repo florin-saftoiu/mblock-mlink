@@ -1,0 +1,14 @@
+[Unit]
+Description=mBlock mLink Service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/usr/bin
+Environment=PATH=/usr/bin:/usr/local/bin
+ExecStart=/usr/bin/mblock-mlink
+Restart=on-failure
+User=root
+
+[Install]
+WantedBy=multi-user.target
